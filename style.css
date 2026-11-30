@@ -1,0 +1,154 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #ffffff;
+}
+
+header {
+    background: #182438;
+    padding: 25px 8%;
+    border-bottom: 1px solid #293950;
+}
+
+header h1 {
+    color: #38bdf8;
+    font-size: 30px;
+}
+
+header p {
+    color: #aab8ca;
+    margin-top: 8px;
+}
+
+main {
+    width: 85%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+section {
+    background: #182438;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    border: 1px solid #293950;
+}
+
+h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 100%;
+    height: 180px;
+    padding: 18px;
+    background: #0b1220;
+    color: #d8f3ff;
+    border: 1px solid #34445c;
+    border-radius: 7px;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    resize: vertical;
+    outline: none;
+}
+
+textarea:focus {
+    border-color: #38bdf8;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 11px 25px;
+    background: #0284c7;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #0369a1;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.secondary {
+    background: #334155;
+}
+
+.secondary:hover {
+    background: #475569;
+}
+
+.output-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+#status {
+    font-size: 12px;
+    color: #fbbf24;
+}
+
+#output {
+    background: #0b1220;
+    color: #86efac;
+    padding: 20px;
+    border-radius: 7px;
+    min-height: 130px;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.command-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.command-list span {
+    background: #263c56;
+    color: #7dd3fc;
+    padding: 9px 15px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #94a3b8;
+    border-top: 1px solid #293950;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: 92%;
+    }
+
+    .output-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

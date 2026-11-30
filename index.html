@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DBShield - DBMS Simulator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>DBShield</h1>
+        <p>Database Management System Simulator</p>
+    </header>
+
+    <main>
+        <section class="editor-section">
+            <h2>SQL Query Editor</h2>
+
+            <textarea id="sqlInput"
+                placeholder="Enter your SQL command here..."></textarea>
+
+            <div class="buttons">
+                <button id="executeBtn">Execute</button>
+                <button id="clearBtn" class="secondary">Clear</button>
+            </div>
+        </section>
+
+        <section class="output-section">
+            <div class="output-heading">
+                <h2>Execution Output</h2>
+                <span id="status">Backend not connected</span>
+            </div>
+
+            <pre id="output">Your query output will appear here...</pre>
+        </section>
+
+        <section class="info-section">
+            <h2>Supported Commands</h2>
+            <div class="command-list">
+                <span>SELECT</span>
+                <span>INSERT</span>
+                <span>UPDATE</span>
+                <span>DELETE</span>
+                <span>BEGIN</span>
+                <span>COMMIT</span>
+                <span>ROLLBACK</span>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>DBShield | C++ DBMS Simulation Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
